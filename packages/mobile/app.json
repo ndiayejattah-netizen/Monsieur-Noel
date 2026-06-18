@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.monsieurnoelx9k2.runable",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1B4F72"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "apiUrl": "https://monsieu-s3a7o52-preview-4200.runable.site/",
+      "applicationId": "monsieu-s3a7o52"
+    },
+    "ios": {
+      "bundleIdentifier": "com.monsieurnoelx9k2.runable",
+      "supportsTablet": true
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#1B4F72"
+    },
+    "name": "Monsieur Noël",
+    "slug": "monsieur-noel",
+    "version": "1.0.0",
+    "scheme": "monsieur-noel",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permettre à Monsieur Noël d'accéder à vos photos pour analyser vos courriers."
+        }
+      ]
+    ]
+  }
+}
